@@ -1,0 +1,16 @@
+{
+  "name": "clover-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for managing Clover POS menus via Claude",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
